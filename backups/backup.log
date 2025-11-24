@@ -1,0 +1,9 @@
+[2025-11-21 16:45:51] INFO: Starting backup of C:UserslenovoDesktopCalendarViewer
+[2025-11-21 16:45:52] INFO: Destination: /c/Users/lenovo/Desktop/backup/backups
+[2025-11-21 16:45:52] INFO: Excludes: .git,node_modules,.cache
+[2025-11-21 16:45:52] ERROR: Source folder not found: C:UserslenovoDesktopCalendarViewer
+[2025-11-21 16:46:51] INFO: Starting backup of C:/Users/lenovo/Desktop/CalendarViewer
+[2025-11-21 16:46:51] INFO: Destination: /c/Users/lenovo/Desktop/backup/backups
+[2025-11-21 16:46:51] INFO: Excludes: .git,node_modules,.cache
+[2025-11-21 16:46:53] INFO: Creating archive: CalendarViewer-2025-11-21-1646.tar.gz
+[2025-11-21 16:46:53] SUCCESS: Backup created: CalendarViewer-2025-11-21-1646.tar.gz
